@@ -28,11 +28,6 @@
 
 Final-year **Computer Engineering** student at **HCMUTE**, working on **embedded firmware and microcontrollers**. Off duty, I'm an amateur filmmaker who loves shooting and color grading.
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/menvo-info?label=FOLLOWERS&style=for-the-badge&color=00D9FF&labelColor=1a1b27" />
-  <img src="https://komarev.com/ghpvc/?username=menvo-info&label=PROFILE_VIEWS&color=00D9FF&style=for-the-badge" />
-</p>
-
 </td>
 </tr>
 </table>
@@ -61,46 +56,20 @@ Born in **2005 in Dong Thap**, I grew up loving geometry, which led me to the **
 
 ---
 
-## 🛠️ TECH STACK
+## 🔧 PROJECTS
 
-### LANGUAGES
-<p><img src="https://skillicons.dev/icons?i=c,cpp,py" height="48" /></p>
+| Project | What it is | Stack |
+|---|---|---|
+| [**ble-multihop-network**](https://github.com/menvo-info/ble-multihop-network) | Multi-hop BLE sensor network on Raspberry Pi Pico 2 W, with hand-soldered nodes and INA219 power measurement | Pico 2 W · BLE · MQTT |
+| [**piano-game**](https://github.com/menvo-info/piano-game) | Piano rhythm game on the AK Base Kit (STM32L151), built on an event-driven firmware framework. *Work in progress.* | C · STM32 · AK framework |
+| [**ble-sensor-network**](https://github.com/menvo-info/ble-sensor-network) | Three-node ESP32 BLE GATT sensor network with ACK-based relay failover | ESP32 · NimBLE · PlatformIO |
+| [**algorithms**](https://github.com/menvo-info/algorithms) | Algorithm practice in C/C++: LeetCode and fundamentals | C · C++ |
 
-### HARDWARE & PLATFORMS
-<p><img src="https://skillicons.dev/icons?i=arduino,raspberrypi" height="48" /> <img src="https://github.com/user-attachments/assets/85a5b38f-c0be-4fd2-9c3d-11ee44a05b6a" height="48" /> <img src="https://github.com/user-attachments/assets/976d0256-adf5-4a57-a85e-bc0c8e0e80ee" height="48" /> <img src="https://github.com/user-attachments/assets/52055a51-65f9-4010-86f0-534532f2342e" height="48" /></p>
-
-### EMBEDDED & PROTOCOLS
-<p><img src="https://github.com/user-attachments/assets/ff87c792-0288-4e42-be83-39da84ab4b3c" height="48" /> <img src="https://github.com/user-attachments/assets/92667e17-2f45-4e8e-97c3-4abbeb702b23" height="48" /> <img src="https://github.com/user-attachments/assets/57dda17c-76f1-443e-b7e2-357e6a657f8a" height="48" /> <img src="https://github.com/user-attachments/assets/87ed45b0-08fd-494a-8635-9c4f31bc01aa" height="48" /> <img src="https://github.com/user-attachments/assets/ff7c137c-ca18-41a1-bbe5-f759be6f4c89" height="48" /> <img src="https://github.com/user-attachments/assets/3a9e3090-4439-4399-a123-6bcbed908a92" height="48" /></p>
-
-### TOOLS
-<p><img src="https://skillicons.dev/icons?i=linux,git,github,vscode,opencv" height="48" /> <img src="https://github.com/user-attachments/assets/6a2b25a8-896d-4287-ad99-11bf91bfb732" height="48" /> <img src="https://github.com/user-attachments/assets/28cc8053-a1ec-4280-be22-bea551e5e848" height="48" /></p>
-
----
-
-## 📊 GIT STATS
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=menvo-info&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=menvo-info&theme=tokyonight" height="150" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=menvo-info&theme=tokyonight" height="150" />
-</p>
+<!-- NEXT: add a short demo video under the table (drag & drop an .mp4 into the GitHub editor):
+- piano game running on the AK kit
+- BLE network running with the hand-soldered nodes
+-->
 
 ---
-
-## 👾 CONTRIBUTION GRAPH
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/menvo-info/menvo-info/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/menvo-info/menvo-info/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/menvo-info/menvo-info/output/pacman-contribution-graph.svg">
-</picture>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:1a1b27&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=twinkling" />
-</p>
 
 <p align="center"><sub>© 2026 VO NGOC MEN</sub></p>
