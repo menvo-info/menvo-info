@@ -56,17 +56,4 @@ Born in **2005 in Dong Thap**, I grew up loving geometry, which led me to the **
 
 ---
 
-## 🔧 PROJECTS
-
-These are my personal projects, built using the platforms, libraries, and frameworks documented in each repository.
-
-| Project | Description | Stack |
-|---|---|---|
-| [**ble-multihop-network**](https://github.com/menvo-info/ble-multihop-network) | Multi-hop BLE sensor network on Raspberry Pi Pico 2 W for collecting and forwarding sensor data | Pico 2 W · BLE · MQTT |
-| [**piano-game**](https://github.com/menvo-info/piano-game) | Piano rhythm game project on the AK Base Kit, focused on falling notes, button controls, and buzzer audio | C · STM32L151 · AK framework |
-| [**ble-sensor-network**](https://github.com/menvo-info/ble-sensor-network) | Three-node ESP32 BLE sensor network with ACK-based relay failover | ESP32 · NimBLE · PlatformIO |
-| [**algorithms**](https://github.com/menvo-info/algorithms) | C/C++ algorithm practice covering LeetCode problems and programming fundamentals | C · C++ |
-
----
-
 <p align="center"><sub>© 2026 VO NGOC MEN</sub></p>
